@@ -7,6 +7,6 @@ Hacettepe Üniversitesi'nde Bilgisayar ve Öğretim Teknolojileri Eğitimi okudu
 Çalıştığım alanlar: eğitim teknolojileri, öğretim tasarımı, eğitimde yapay zekâ, gençlik projeleri.
 
 - Web sitem ve özgeçmişim: [irfanbaskaya.vercel.app](https://irfanbaskaya.vercel.app/)
-- LinkedIn: [linkedin.com/in/irfanbaskaya](https://www.linkedin.com/in/irfanbaskaya/)
+- LinkedIn: [linkedin.com/in/irfanbaskaya](https://www.linkedin.com/in/irfanbaskaya)
 - KROW: [krow.com.tr](https://krow.com.tr)
 - Köşe yazılarım: [61saat.com/irfan-baskaya](https://www.61saat.com/irfan-baskaya)
