@@ -1,8 +1,10 @@
 # Merhaba, ben İrfan Başkaya
 
-KROW Eğitim Teknolojileri A.Ş.'nin kurucu ortağıyım. Sınava hazırlanan öğrenciler için mobil öğrenme uygulaması KROW'u geliştiriyorum; KROW, TEKNOFEST Eğitim Teknolojileri finaline kaldı ve ön-tohum yatırım aldı.
+Teknoloji girişimcisi, gençlik çalışanı ve eğitimciyim.
 
-Hacettepe Üniversitesi'nde Bilgisayar ve Öğretim Teknolojileri Eğitimi okudum, yüksek lisansımı Ondokuz Mayıs Üniversitesi'nde tamamladım. Gençlik Hizmetleri Genel Müdürlüğü'nde Gençlik Hizmetleri Memuru olarak çalışıyorum.
+EdTech girişimi KROW Eğitim Teknolojileri A.Ş.'nin kurucu ortağıyım. Sınava hazırlanan öğrenciler için mobil öğrenme uygulaması KROW'u geliştiriyorum; KROW, TEKNOFEST Eğitim Teknolojileri finaline kaldı ve ön-tohum yatırım aldı.
+
+Hacettepe Üniversitesi'nde Bilgisayar ve Öğretim Teknolojileri Eğitimi okudum, yüksek lisansımı Ondokuz Mayıs Üniversitesi'nde tamamladım. Trabzon'da, Gençlik Hizmetleri Genel Müdürlüğü'nde Gençlik Hizmetleri Memuru olarak çalışıyorum.
 
 Çalıştığım alanlar: eğitim teknolojileri, öğretim tasarımı, eğitimde yapay zekâ, gençlik projeleri.
 
